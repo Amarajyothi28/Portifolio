@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Personal portfolio of Chitikiredday Amara Jyothi — B.Tech student in Artificial Intelligence and Machine Learning at Pragati Engineering College.">
+  <meta name="author" content="Chitikiredday Amara Jyothi">
+  <meta name="theme-color" content="#080B18">
+  <title>Amara Jyothi | AI &amp; Machine Learning Portfolio</title>
+
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Accessible skip link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Scroll progress indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient animated background layer -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-orb bg-orb-purple"></div>
+    <div class="bg-orb bg-orb-blue"></div>
+    <div class="bg-orb bg-orb-violet"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Smoky cursor effect layer (desktop pointers only) -->
+  <canvas id="smokeCursor" class="smoke-cursor-canvas" aria-hidden="true"></canvas>
+
+  <!-- ==================== A. NAVIGATION BAR ==================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="Amara Jyothi — Back to top">
+        <span class="brand-badge" aria-hidden="true">AJ</span>
+        <span class="brand-text">Amara <span class="gradient-text">Jyothi</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Dimmed glass backdrop for open mobile navigation drawer -->
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <!-- ==================== B. HERO SECTION ==================== -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-eyebrow glass-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech Student | Artificial Intelligence &amp; Machine Learning</span>
+          </div>
+
+          <p class="hero-name-label">CHITIKIREDDAY AMARA JYOTHI</p>
+
+          <h1 class="hero-headline">
+            Building Tomorrow with
+            <span class="gradient-text">Code, Creativity &amp; Intelligence.</span>
+          </h1>
+
+          <div class="hero-typing-row" aria-live="off">
+            <span class="typing-prefix">Exploring</span>
+            <span class="typing-wrapper">
+              <span class="typing-text" id="typingText">Artificial Intelligence</span><span class="typing-cursor" aria-hidden="true"></span>
+            </span>
+          </div>
+
+          <p class="hero-intro">
+            Hello! I'm Amara Jyothi, an enthusiastic Artificial Intelligence and Machine Learning student passionate about programming, problem-solving and emerging technologies. I enjoy learning new concepts and developing projects that strengthen my technical skills.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-glass">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Circular glass initials avatar with floating elements -->
+        <div class="hero-visual reveal" data-reveal-delay="150">
+          <div class="avatar-stage">
+            <!-- Outer rotating subtle ring -->
+            <div class="orbit-ring orbit-ring-outer" aria-hidden="true"></div>
+            <div class="orbit-ring orbit-ring-inner" aria-hidden="true"></div>
+
+            <!-- Glowing backdrop halo -->
+            <div class="avatar-halo" aria-hidden="true"></div>
+
+            <!-- Circular glass frame with initials avatar -->
+            <div class="avatar-frame" role="img" aria-label="Elegant AJ monogram avatar representing Chitikiredday Amara Jyothi">
+              <div class="avatar-core">
+                <span class="avatar-initials">AJ</span>
+                <span class="avatar-sub">AI &amp; ML</span>
+              </div>
+            </div>
+
+            <!-- Floating decorative glass badges (row below avatar on small phones) -->
+            <div class="float-cards-group" aria-hidden="true">
+              <div class="float-card float-card-top glass-card">
+                <span class="float-icon float-icon-purple">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-1v1a4 4 0 0 1-8 0v-1H7a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3h1V6a4 4 0 0 1 4-4Z"></path>
+                    <circle cx="9.5" cy="11" r="1"></circle>
+                    <circle cx="14.5" cy="11" r="1"></circle>
+                  </svg>
+                </span>
+                <div class="float-copy">
+                  <span class="float-title">AI &amp; ML</span>
+                  <span class="float-meta">B.Tech 2025–2029</span>
+                </div>
+              </div>
+
+              <div class="float-card float-card-left glass-card">
+                <span class="float-icon float-icon-blue">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </span>
+                <div class="float-copy">
+                  <span class="float-title">C • C++ • Python</span>
+                  <span class="float-meta">Problem Solving</span>
+                </div>
+              </div>
+
+              <div class="float-card float-card-bottom glass-card">
+                <span class="float-icon float-icon-mix">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                  </svg>
+                </span>
+                <div class="float-copy">
+                  <span class="float-title">9.49 CGPA</span>
+                  <span class="float-meta">Academic Standing</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle scroll indicator -->
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About Me section">
+        <span class="scroll-cue-mouse" aria-hidden="true">
+          <span class="scroll-cue-wheel"></span>
+        </span>
+        <span class="scroll-cue-label">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ==================== C. ABOUT ME ==================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Curious Mind, <span class="gradient-text">Structured Code</span></h2>
+          <span class="section-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="about-layout">
+          <div class="glass-card about-main spotlight-card reveal">
+            <p class="about-lead">
+              I'm currently pursuing B.Tech in Artificial Intelligence and Machine Learning at Pragati Engineering College. I am passionate about exploring AI, Machine Learning, Generative AI and software development. I continuously work on improving my coding, analytical thinking and problem-solving abilities.
+            </p>
+            <div class="about-meta-grid">
+              <div class="about-meta-item">
+                <span class="meta-label">Institution</span>
+                <span class="meta-value">Pragati Engineering College</span>
+              </div>
+              <div class="about-meta-item">
+                <span class="meta-label">Discipline</span>
+                <span class="meta-value">AI &amp; Machine Learning</span>
+              </div>
+              <div class="about-meta-item">
+                <span class="meta-label">Academic Batch</span>
+                <span class="meta-value">2025 – 2029</span>
+              </div>
+              <div class="about-meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Andhra Pradesh, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-pillars">
+            <article class="glass-card pillar-card spotlight-card reveal" data-reveal-delay="80">
+              <div class="icon-badge icon-badge-purple" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-1v1a4 4 0 0 1-8 0v-1H7a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3h1V6a4 4 0 0 1 4-4Z"></path>
+                  <path d="M9 11h.01"></path>
+                  <path d="M15 11h.01"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="pillar-title">AI &amp; Machine Learning Enthusiast</h3>
+                <p class="pillar-desc">Driven to understand intelligent systems, data patterns and modern generative technologies from the ground up.</p>
+              </div>
+            </article>
+
+            <article class="glass-card pillar-card spotlight-card reveal" data-reveal-delay="160">
+              <div class="icon-badge icon-badge-blue" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="pillar-title">Problem Solver</h3>
+                <p class="pillar-desc">Enjoy breaking complex challenges into logical steps through C, C++, Python and core algorithmic thinking.</p>
+              </div>
+            </article>
+
+            <article class="glass-card pillar-card spotlight-card reveal" data-reveal-delay="240">
+              <div class="icon-badge icon-badge-mix" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path>
+                  <path d="m9 9.5 2 2 4-4"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="pillar-title">Continuous Learner</h3>
+                <p class="pillar-desc">Consistently building hands-on projects and deepening fundamentals across software engineering and AI.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== D. EDUCATION ==================== -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Education</span>
+          <h2 class="section-title">Academic <span class="gradient-text">Journey</span></h2>
+          <p class="section-subtitle">A strong academic foundation reflecting consistency, curiosity and dedication to engineering fundamentals.</p>
+          <span class="section-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="timeline">
+          <!-- B.Tech -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="glass-card timeline-card spotlight-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="timeline-year">2025–2029</span>
+                  <h3 class="timeline-title">B.Tech – Artificial Intelligence &amp; Machine Learning</h3>
+                  <p class="timeline-school">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>Pragati Engineering College, Surampalem, Andhra Pradesh</span>
+                  </p>
+                </div>
+                <div class="score-pill score-pill-featured">
+                  <span class="score-pill-value">9.49</span>
+                  <span class="score-pill-label">CGPA</span>
+                </div>
+              </div>
+
+              <div class="timeline-metrics">
+                <div class="metric-chip">
+                  <span class="metric-chip-label">1st Semester SGPA</span>
+                  <span class="metric-chip-value">9.41</span>
+                </div>
+                <div class="metric-chip">
+                  <span class="metric-chip-label">2nd Semester SGPA</span>
+                  <span class="metric-chip-value">9.56</span>
+                </div>
+              </div>
+
+              <div class="score-track" aria-label="B.Tech CGPA 9.49 out of 10">
+                <div class="score-fill" data-width="94.9%"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Intermediate -->
+          <article class="timeline-item reveal" data-reveal-delay="120">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="glass-card timeline-card spotlight-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="timeline-year">2023–2025</span>
+                  <h3 class="timeline-title">Intermediate – MPC</h3>
+                  <p class="timeline-school">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>Rajamahendri Junior College, Andhra Pradesh</span>
+                  </p>
+                </div>
+                <div class="score-pill">
+                  <span class="score-pill-value">96.8%</span>
+                  <span class="score-pill-label">Percentage</span>
+                </div>
+              </div>
+
+              <div class="timeline-metrics">
+                <div class="metric-chip">
+                  <span class="metric-chip-label">Total Marks</span>
+                  <span class="metric-chip-value">968/1000</span>
+                </div>
+                <div class="metric-chip">
+                  <span class="metric-chip-label">Stream</span>
+                  <span class="metric-chip-value">MPC</span>
+                </div>
+              </div>
+
+              <div class="score-track" aria-label="Intermediate Percentage 96.8 percent">
+                <div class="score-fill score-fill-blue" data-width="96.8%"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- SSC -->
+          <article class="timeline-item reveal" data-reveal-delay="240">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="glass-card timeline-card spotlight-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="timeline-year">2023</span>
+                  <h3 class="timeline-title">Secondary School Certificate (SSC)</h3>
+                  <p class="timeline-school">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>Government High School, Seethanagaram, Andhra Pradesh</span>
+                  </p>
+                </div>
+                <div class="score-pill">
+                  <span class="score-pill-value">89.3%</span>
+                  <span class="score-pill-label">Percentage</span>
+                </div>
+              </div>
+
+              <div class="timeline-metrics">
+                <div class="metric-chip">
+                  <span class="metric-chip-label">Total Marks</span>
+                  <span class="metric-chip-value">536/600</span>
+                </div>
+              </div>
+
+              <div class="score-track" aria-label="SSC Percentage 89.3 percent">
+                <div class="score-fill" data-width="89.3%"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== E. TECHNICAL SKILLS ==================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Technical Skills</span>
+          <h2 class="section-title">Tools, Languages &amp; <span class="gradient-text">Core Concepts</span></h2>
+          <p class="section-subtitle">Technologies, foundational computer science concepts and essential soft skills I actively practice.</p>
+          <span class="section-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <article class="glass-card skill-card spotlight-card reveal">
+            <div class="skill-card-head">
+              <div class="icon-badge icon-badge-purple" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3 class="skill-card-title">Programming Languages</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-pill">
+                <span class="skill-glyph" aria-hidden="true">C</span>
+                <span>C</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-glyph" aria-hidden="true">C+</span>
+                <span>C++</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-glyph" aria-hidden="true">Py</span>
+                <span>Python</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-glyph" aria-hidden="true">Jv</span>
+                <span>Java</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Development Tools -->
+          <article class="glass-card skill-card spotlight-card reveal" data-reveal-delay="100">
+            <div class="skill-card-head">
+              <div class="icon-badge icon-badge-blue" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <path d="M8 21h8"></path>
+                  <path d="M12 17v4"></path>
+                </svg>
+              </div>
+              <h3 class="skill-card-title">Development Tools</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" x2="20" y1="19" y2="19"></line>
+                </svg>
+                <span>Visual Studio Code</span>
+              </li>
+              <li class="skill-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="M12 3v6m0 6v6M3 12h6m6 0h6"></path>
+                </svg>
+                <span>GitHub</span>
+              </li>
+              <li class="skill-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path>
+                </svg>
+                <span>Jupyter Notebook</span>
+              </li>
+              <li class="skill-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="m18 16 4-4-4-4"></path>
+                  <path d="m6 8-4 4 4 4"></path>
+                  <path d="m14.5 4-5 16"></path>
+                </svg>
+                <span>Dev C++</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Core Concepts -->
+          <article class="glass-card skill-card spotlight-card reveal" data-reveal-delay="180">
+            <div class="skill-card-head">
+              <div class="icon-badge icon-badge-mix" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                  <path d="M10 6.5h4"></path>
+                  <path d="M17.5 10v4"></path>
+                  <path d="M6.5 10v7.5H14"></path>
+                </svg>
+              </div>
+              <h3 class="skill-card-title">Core Concepts</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="18" cy="18" r="3"></circle>
+                  <circle cx="6" cy="6" r="3"></circle>
+                  <path d="M6 21V9a9 9 0 0 0 9 9"></path>
+                </svg>
+                <span>Data Structures and Algorithms</span>
+              </li>
+              <li class="skill-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                </svg>
+                <span>Object-Oriented Programming</span>
+              </li>
+              <li class="skill-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+                <span>Problem Solving</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Other Skills -->
+          <article class="glass-card skill-card spotlight-card reveal" data-reveal-delay="260">
+            <div class="skill-card-head">
+              <div class="icon-badge icon-badge-purple" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20h9"></path>
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+                </svg>
+              </div>
+              <h3 class="skill-card-title">Other Skills</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-pill"><span>MS Word</span></li>
+              <li class="skill-pill"><span>MS Excel</span></li>
+              <li class="skill-pill"><span>PowerPoint</span></li>
+              <li class="skill-pill"><span>Communication</span></li>
+              <li class="skill-pill"><span>Time Management</span></li>
+              <li class="skill-pill"><span>Critical Thinking</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== F. PROJECTS ==================== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Projects</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
+          <p class="section-subtitle">Hands-on projects that strengthened my programming fundamentals, logic building and technical curiosity.</p>
+          <span class="section-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Snake Game -->
+          <article class="glass-card project-card spotlight-card reveal">
+            <div class="project-visual project-visual-snake" aria-hidden="true">
+              <span class="project-number">01</span>
+              <svg class="project-art" viewBox="0 0 220 120" fill="none">
+                <defs>
+                  <linearGradient id="snakeGrad" x1="20" y1="90" x2="180" y2="30" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#9B6DFF"></stop>
+                    <stop offset="1" stop-color="#4DA6FF"></stop>
+                  </linearGradient>
+                </defs>
+                <!-- Subtle grid -->
+                <path d="M20 20h180M20 45h180M20 70h180M20 95h180M50 15v90M85 15v90M120 15v90M155 15v90M190 15v90" stroke="rgba(255,255,255,0.06)" stroke-width="1"></path>
+                <!-- Stylized snake path -->
+                <path d="M40 85h45V55h45V35h40" stroke="url(#snakeGrad)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                <!-- Snake head dot -->
+                <circle cx="170" cy="35" r="7" fill="#F5F5FF"></circle>
+                <circle cx="172" cy="33" r="2" fill="#080B18"></circle>
+                <!-- Food orb -->
+                <circle cx="170" cy="82" r="9" fill="rgba(77,166,255,0.22)"></circle>
+                <circle cx="170" cy="82" r="4.5" fill="#4DA6FF"></circle>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-icon-row">
+                <span class="project-kind">Console Application</span>
+              </div>
+              <h3 class="project-title">Snake Game</h3>
+              <p class="project-desc">
+                Developed a C-based application demonstrating programming fundamentals and logical problem-solving.
+              </p>
+              <div class="project-tags">
+                <span class="tech-tag">C Language</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Quantum Random Number Generator -->
+          <article class="glass-card project-card spotlight-card reveal" data-reveal-delay="120">
+            <div class="project-visual project-visual-quantum" aria-hidden="true">
+              <span class="project-number">02</span>
+              <svg class="project-art" viewBox="0 0 220 120" fill="none">
+                <defs>
+                  <linearGradient id="quantumGrad" x1="50" y1="20" x2="170" y2="100" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#4DA6FF"></stop>
+                    <stop offset="1" stop-color="#9B6DFF"></stop>
+                  </linearGradient>
+                </defs>
+                <!-- Orbital ellipses inspired by quantum states -->
+                <circle cx="110" cy="60" r="36" stroke="rgba(155,109,255,0.3)" stroke-width="1.5"></circle>
+                <ellipse cx="110" cy="60" rx="54" ry="18" transform="rotate(-24 110 60)" stroke="url(#quantumGrad)" stroke-width="1.8"></ellipse>
+                <ellipse cx="110" cy="60" rx="54" ry="18" transform="rotate(24 110 60)" stroke="rgba(77,166,255,0.65)" stroke-width="1.5"></ellipse>
+                <line x1="110" y1="16" x2="110" y2="104" stroke="rgba(255,255,255,0.12)" stroke-dasharray="3 4"></line>
+                <!-- Core & nodes -->
+                <circle cx="110" cy="60" r="10" fill="rgba(155,109,255,0.28)"></circle>
+                <circle cx="110" cy="60" r="5" fill="#F5F5FF"></circle>
+                <circle cx="159" cy="40" r="4" fill="#4DA6FF"></circle>
+                <circle cx="62" cy="80" r="4" fill="#9B6DFF"></circle>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-icon-row">
+                <span class="project-kind">Quantum-Inspired Exploration</span>
+              </div>
+              <h3 class="project-title">Quantum Random Number Generator</h3>
+              <p class="project-desc">
+                Built a quantum-inspired random number generator in Python to explore unpredictable random number generation.
+              </p>
+              <div class="project-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Jupyter Notebook</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Guess the Word Game -->
+          <article class="glass-card project-card spotlight-card reveal" data-reveal-delay="240">
+            <div class="project-visual project-visual-word" aria-hidden="true">
+              <span class="project-number">03</span>
+              <svg class="project-art" viewBox="0 0 220 120" fill="none">
+                <defs>
+                  <linearGradient id="wordGrad" x1="30" y1="30" x2="190" y2="90" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#9B6DFF"></stop>
+                    <stop offset="1" stop-color="#4DA6FF"></stop>
+                  </linearGradient>
+                </defs>
+                <!-- Letter tiles -->
+                <rect x="28" y="40" width="32" height="40" rx="8" fill="rgba(155,109,255,0.22)" stroke="url(#wordGrad)" stroke-width="1.5"></rect>
+                <rect x="68" y="40" width="32" height="40" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"></rect>
+                <rect x="108" y="40" width="32" height="40" rx="8" fill="rgba(77,166,255,0.22)" stroke="url(#wordGrad)" stroke-width="1.5"></rect>
+                <rect x="148" y="40" width="32" height="40" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.16)" stroke-dasharray="4 3" stroke-width="1.5"></rect>
+                <text x="44" y="66" text-anchor="middle" fill="#F5F5FF" font-family="Poppins, sans-serif" font-weight="700" font-size="18">C</text>
+                <text x="84" y="66" text-anchor="middle" fill="#A8AEC5" font-family="Poppins, sans-serif" font-weight="700" font-size="18">_</text>
+                <text x="124" y="66" text-anchor="middle" fill="#F5F5FF" font-family="Poppins, sans-serif" font-weight="700" font-size="18">D</text>
+                <text x="164" y="66" text-anchor="middle" fill="#4DA6FF" font-family="Poppins, sans-serif" font-weight="700" font-size="18">?</text>
+                <!-- Subtle sparkle dots -->
+                <circle cx="192" cy="34" r="3" fill="#9B6DFF" opacity="0.8"></circle>
+                <circle cx="30" cy="95" r="2.5" fill="#4DA6FF" opacity="0.7"></circle>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-icon-row">
+                <span class="project-kind">Interactive Game</span>
+              </div>
+              <h3 class="project-title">Guess the Word Game</h3>
+              <p class="project-desc">
+                Created an interactive word-guessing game using C++ with user input, game logic and conditional programming.
+              </p>
+              <div class="project-tags">
+                <span class="tech-tag">C++</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== G. ACHIEVEMENTS ==================== -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Achievements</span>
+          <h2 class="section-title">Academic <span class="gradient-text">Milestones</span></h2>
+          <p class="section-subtitle">Consistent performance built through focused study, discipline and continuous practice.</p>
+          <span class="section-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="glass-card stat-card spotlight-card reveal">
+            <div class="stat-icon icon-badge-purple" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <div class="stat-value">
+              <span class="counter" data-target="9.49" data-decimals="2">0</span>
+            </div>
+            <h3 class="stat-label">CGPA in B.Tech</h3>
+            <p class="stat-meta">1st Sem: 9.41 &bull; 2nd Sem: 9.56</p>
+          </article>
+
+          <article class="glass-card stat-card spotlight-card reveal" data-reveal-delay="100">
+            <div class="stat-icon icon-badge-blue" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20V10"></path>
+                <path d="M18 20V4"></path>
+                <path d="M6 20v-4"></path>
+              </svg>
+            </div>
+            <div class="stat-value">
+              <span class="counter" data-target="96.8" data-decimals="1" data-suffix="%">0%</span>
+            </div>
+            <h3 class="stat-label">in Intermediate</h3>
+            <p class="stat-meta">968 / 1000 Marks &bull; MPC</p>
+          </article>
+
+          <article class="glass-card stat-card spotlight-card reveal" data-reveal-delay="200">
+            <div class="stat-icon icon-badge-mix" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div class="stat-value">
+              <span class="counter" data-target="89.3" data-decimals="1" data-suffix="%">0%</span>
+            </div>
+            <h3 class="stat-label">in SSC</h3>
+            <p class="stat-meta">536 / 600 Marks &bull; 2023</p>
+          </article>
+
+          <article class="glass-card stat-card stat-card-focus spotlight-card reveal" data-reveal-delay="300">
+            <div class="stat-icon icon-badge-purple" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"></path>
+              </svg>
+            </div>
+            <h3 class="stat-focus-title">Growth in Progress</h3>
+            <p class="stat-focus-desc">Actively strengthening programming and problem-solving skills.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== H. AREAS OF INTEREST ==================== -->
+    <section id="interests" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Areas of Interest</span>
+          <h2 class="section-title">What Inspires My <span class="gradient-text">Learning</span></h2>
+          <span class="section-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="interests-grid">
+          <article class="glass-card interest-card spotlight-card reveal">
+            <div class="icon-badge icon-badge-purple" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"></path>
+              </svg>
+            </div>
+            <h3 class="interest-title">Artificial Intelligence &amp; Machine Learning</h3>
+            <p class="interest-desc">Understanding how models learn from data to solve real-world problems intelligently.</p>
+          </article>
+
+          <article class="glass-card interest-card spotlight-card reveal" data-reveal-delay="90">
+            <div class="icon-badge icon-badge-blue" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3Z"></path>
+              </svg>
+            </div>
+            <h3 class="interest-title">Generative AI</h3>
+            <p class="interest-desc">Exploring creative AI systems that synthesize language, code and innovative ideas.</p>
+          </article>
+
+          <article class="glass-card interest-card spotlight-card reveal" data-reveal-delay="180">
+            <div class="icon-badge icon-badge-mix" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18h6"></path>
+                <path d="M10 22h4"></path>
+                <path d="M12 2a7 7 0 0 0-4 12.74c.56.45 1 1.07 1 1.79V17h6v-.47c0-.72.44-1.34 1-1.79A7 7 0 0 0 12 2Z"></path>
+              </svg>
+            </div>
+            <h3 class="interest-title">Problem Solving &amp; Algorithmic Thinking</h3>
+            <p class="interest-desc">Designing clear, efficient approaches to structured challenges with strong CS fundamentals.</p>
+          </article>
+
+          <article class="glass-card interest-card spotlight-card reveal" data-reveal-delay="270">
+            <div class="icon-badge icon-badge-blue" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
+                <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
+                <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+                <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+              </svg>
+            </div>
+            <h3 class="interest-title">Emerging Technologies</h3>
+            <p class="interest-desc">Staying curious about breakthroughs shaping software engineering and computing's future.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== I. CONTACT SECTION ==================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="glass-card contact-wrapper spotlight-card reveal">
+          <div class="contact-glow" aria-hidden="true"></div>
+
+          <span class="section-tag">Contact</span>
+          <h2 class="contact-heading">Let's <span class="gradient-text">Connect!</span></h2>
+          <p class="contact-text">
+            I'm always glad to connect regarding learning opportunities, collaborations, academic projects or internships in Artificial Intelligence, Machine Learning and software development.
+          </p>
+
+          <!-- Primary email bar -->
+          <div class="contact-email-box">
+            <div class="contact-email-info">
+              <span class="icon-badge icon-badge-purple icon-badge-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </span>
+              <a href="mailto:chitikireddyamarajyothi@gmail.com" class="contact-email-link">
+                chitikireddyamarajyothi@gmail.com
+              </a>
+            </div>
+            <button type="button" class="copy-btn" id="copyEmailBtn" data-email="chitikireddyamarajyothi@gmail.com" aria-label="Copy email address">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+              </svg>
+              <span id="copyBtnLabel">Copy</span>
+            </button>
+          </div>
+          <p class="sr-only" id="copyStatus" aria-live="polite"></p>
+
+          <!-- Main CTA button -->
+          <div class="contact-cta-row">
+            <a href="mailto:chitikireddyamarajyothi@gmail.com" class="btn btn-primary btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+              </svg>
+              <span>Email Me</span>
+            </a>
+          </div>
+
+          <!-- Social placeholders (non-interactive since no URLs were supplied) -->
+          <div class="social-placeholders">
+            <div class="social-placeholder-card" aria-label="LinkedIn profile link coming soon">
+              <span class="social-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect width="4" height="12" x="2" y="9"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </span>
+              <div class="social-copy">
+                <span class="social-name">LinkedIn</span>
+                <span class="social-status">Profile link coming soon</span>
+              </div>
+            </div>
+
+            <div class="social-placeholder-card" aria-label="GitHub profile link coming soon">
+              <span class="social-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+              </span>
+              <div class="social-copy">
+                <span class="social-name">GitHub</span>
+                <span class="social-status">Profile link coming soon</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== J. FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-badge brand-badge-sm" aria-hidden="true">AJ</span>
+        <p class="footer-tagline">Designed &amp; Built with Passion by Amara Jyothi</p>
+      </div>
+      <p class="footer-copy">&copy; <span id="currentYear"></span> Amara Jyothi. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
